@@ -1,0 +1,230 @@
+
+
+Version:	3.50
+CmdLine:	C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\ComponentesFX.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\.
+Requires JDK:	Yes
+Requires 64-Bit: No
+Java min ver:	1.024.000
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\;C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps;C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ricoj\AppData\Local\GitHubDesktop\bin;C:\Users\ricoj\AppData\Local\Programs\mongosh\;C:\Program Files\Java\jre-1.8\bin
+JRE paths:	;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\;C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps;C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ricoj\AppData\Local\GitHubDesktop\bin;C:\Users\ricoj\AppData\Local\Programs\mongosh\;C:\Program Files\Java\jre-1.8\bin
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\system32\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Cloudflare\Cloudflare WARP\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\GitHubDesktop\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\mongosh\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Java\jre-1.8\bin\javaw.exe (OK)
+Check javac:	C:\Program Files\Java\jre-1.8\bin\javac.exe (not found)
+64-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+32-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+64-bit search:	SOFTWARE\JavaSoft\JDK...
+Check:		SOFTWARE\JavaSoft\JDK\17.0.12
+Version string: 1.017.000_012 / 64-Bit (Ignore)
+Ignore:		1.017.000_012
+Check:		SOFTWARE\JavaSoft\JDK\25
+Version string: 1.025.000 / 64-Bit (OK)
+Check launcher:	C:\Program Files\Java\jdk-25\bin\javaw.exe (OK)
+Check javac:	C:\Program Files\Java\jdk-25\bin\javac.exe (OK)
+Match:		1.025.000
+Runtime used:	1.025.000 (64-bit)
+Launcher:	C:\Program Files\Java\jdk-25\bin\javaw.exe
+Launcher args:	-jar "C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\ComponentesFX.exe"
+Args length:	93/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\ComponentesFX.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\.
+Requires JDK:	Yes
+Requires 64-Bit: No
+Java min ver:	1.024.000
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\;C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps;C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ricoj\AppData\Local\GitHubDesktop\bin;C:\Users\ricoj\AppData\Local\Programs\mongosh\;C:\Program Files\Java\jre-1.8\bin
+JRE paths:	;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\;C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps;C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ricoj\AppData\Local\GitHubDesktop\bin;C:\Users\ricoj\AppData\Local\Programs\mongosh\;C:\Program Files\Java\jre-1.8\bin
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\system32\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Cloudflare\Cloudflare WARP\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\GitHubDesktop\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\mongosh\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Java\jre-1.8\bin\javaw.exe (OK)
+Check javac:	C:\Program Files\Java\jre-1.8\bin\javac.exe (not found)
+64-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+32-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+64-bit search:	SOFTWARE\JavaSoft\JDK...
+Check:		SOFTWARE\JavaSoft\JDK\17.0.12
+Version string: 1.017.000_012 / 64-Bit (Ignore)
+Ignore:		1.017.000_012
+Check:		SOFTWARE\JavaSoft\JDK\25
+Version string: 1.025.000 / 64-Bit (OK)
+Check launcher:	C:\Program Files\Java\jdk-25\bin\javaw.exe (OK)
+Check javac:	C:\Program Files\Java\jdk-25\bin\javac.exe (OK)
+Match:		1.025.000
+Runtime used:	1.025.000 (64-bit)
+Launcher:	C:\Program Files\Java\jdk-25\bin\javaw.exe
+Launcher args:	-jar "C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\ComponentesFX.exe"
+Args length:	93/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\ComponentesFX.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\.
+Requires JDK:	Yes
+Requires 64-Bit: No
+Java min ver:	1.024.000
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\;C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps;C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ricoj\AppData\Local\GitHubDesktop\bin;C:\Users\ricoj\AppData\Local\Programs\mongosh\;C:\Program Files\Java\jre-1.8\bin
+JRE paths:	;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\;C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps;C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ricoj\AppData\Local\GitHubDesktop\bin;C:\Users\ricoj\AppData\Local\Programs\mongosh\;C:\Program Files\Java\jre-1.8\bin
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\system32\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Cloudflare\Cloudflare WARP\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\GitHubDesktop\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\mongosh\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Java\jre-1.8\bin\javaw.exe (OK)
+Check javac:	C:\Program Files\Java\jre-1.8\bin\javac.exe (not found)
+64-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+32-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+64-bit search:	SOFTWARE\JavaSoft\JDK...
+Check:		SOFTWARE\JavaSoft\JDK\17.0.12
+Version string: 1.017.000_012 / 64-Bit (Ignore)
+Ignore:		1.017.000_012
+Check:		SOFTWARE\JavaSoft\JDK\25
+Version string: 1.025.000 / 64-Bit (OK)
+Check launcher:	C:\Program Files\Java\jdk-25\bin\javaw.exe (OK)
+Check javac:	C:\Program Files\Java\jdk-25\bin\javac.exe (OK)
+Match:		1.025.000
+Runtime used:	1.025.000 (64-bit)
+Launcher:	C:\Program Files\Java\jdk-25\bin\javaw.exe
+Launcher args:	-jar "C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\ComponentesFX.exe"
+Args length:	93/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\ComponentesFX.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\.
+Requires JDK:	Yes
+Requires 64-Bit: No
+Java min ver:	1.024.000
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\;C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps;C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ricoj\AppData\Local\GitHubDesktop\bin;C:\Users\ricoj\AppData\Local\Programs\mongosh\;C:\Program Files\Java\jre-1.8\bin
+JRE paths:	;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\;C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps;C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ricoj\AppData\Local\GitHubDesktop\bin;C:\Users\ricoj\AppData\Local\Programs\mongosh\;C:\Program Files\Java\jre-1.8\bin
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\system32\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Cloudflare\Cloudflare WARP\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\GitHubDesktop\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\mongosh\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Java\jre-1.8\bin\javaw.exe (OK)
+Check javac:	C:\Program Files\Java\jre-1.8\bin\javac.exe (not found)
+64-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+32-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+64-bit search:	SOFTWARE\JavaSoft\JDK...
+Check:		SOFTWARE\JavaSoft\JDK\17.0.12
+Version string: 1.017.000_012 / 64-Bit (Ignore)
+Ignore:		1.017.000_012
+Check:		SOFTWARE\JavaSoft\JDK\25
+Version string: 1.025.000 / 64-Bit (OK)
+Check launcher:	C:\Program Files\Java\jdk-25\bin\javaw.exe (OK)
+Check javac:	C:\Program Files\Java\jdk-25\bin\javac.exe (OK)
+Match:		1.025.000
+Runtime used:	1.025.000 (64-bit)
+Launcher:	C:\Program Files\Java\jdk-25\bin\javaw.exe
+Launcher args:	-jar "C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\ComponentesFX.exe"
+Args length:	93/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\ComponentesFX.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\.
+Requires JDK:	Yes
+Requires 64-Bit: No
+Java min ver:	1.024.000
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\;C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps;C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ricoj\AppData\Local\GitHubDesktop\bin;C:\Users\ricoj\AppData\Local\Programs\mongosh\;C:\Program Files\Java\jre-1.8\bin
+JRE paths:	;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\;C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps;C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ricoj\AppData\Local\GitHubDesktop\bin;C:\Users\ricoj\AppData\Local\Programs\mongosh\;C:\Program Files\Java\jre-1.8\bin
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\system32\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\Desktop\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r3\mingw64\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Cloudflare\Cloudflare WARP\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\Python\Launcher\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\Microsoft VS Code\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\GitHubDesktop\bin\javaw.exe (not found)
+Check launcher:	C:\Users\ricoj\AppData\Local\Programs\mongosh\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Java\jre-1.8\bin\javaw.exe (OK)
+Check javac:	C:\Program Files\Java\jre-1.8\bin\javac.exe (not found)
+64-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+32-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+64-bit search:	SOFTWARE\JavaSoft\JDK...
+Check:		SOFTWARE\JavaSoft\JDK\17.0.12
+Version string: 1.017.000_012 / 64-Bit (Ignore)
+Ignore:		1.017.000_012
+Check:		SOFTWARE\JavaSoft\JDK\25
+Version string: 1.025.000 / 64-Bit (OK)
+Check launcher:	C:\Program Files\Java\jdk-25\bin\javaw.exe (OK)
+Check javac:	C:\Program Files\Java\jdk-25\bin\javac.exe (OK)
+Match:		1.025.000
+Runtime used:	1.025.000 (64-bit)
+Launcher:	C:\Program Files\Java\jdk-25\bin\javaw.exe
+Launcher args:	-jar "C:\Users\ricoj\Desktop\2ºCFGS\Desarrollo de interfaces\ComponentesFX\ComponentesFX.exe"
+Args length:	93/32768 chars
+Exit code:	0
